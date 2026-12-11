@@ -39,18 +39,27 @@
    cd sentinel-eco-monitor
 
 2. Создайте виртуальное окружение:
+   ```bash
    python -m venv venv
+   ```
    # Windows:
+   ```bash
    venv\Scripts\activate
+   ```
    # macOS / Linux:
+   ```bash
    source venv/bin/activate
 
 3. Установите зависимости:
+   ```bash
    pip install -r requirements.txt
 
 4. Запустите исследовательский скрипт (EDA + замер качества на 200 реальных снимках):
+   ```bash
    python evaluate_and_eda.py --samples 200
 
 5. Запустите интерактивный веб-прототип:
+   ```bash
    streamlit run app.py
+   ```
    > **Примечание при первом запуске:** Streamlit может вывести приветствие и запросить `Email:` для подписки на новости. **Ничего не вводите — просто нажмите клавишу `Enter`**, чтобы оставить поле пустым. После этого приложение автоматически откроется в браузере по адресу `http://localhost:8501`, а датасет и веса модели скачаются и закэшируются локально.
