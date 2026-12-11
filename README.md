@@ -43,11 +43,11 @@
    python -m venv venv
 
 3. Активируйте виртуальное окружение:
-   ## Windows:
+   ### Для Windows:
    ```bash
    venv\Scripts\activate
    ```
-   ## macOS / Linux:
+   ### Для macOS / Linux:
    ```bash
    source venv/bin/activate
 
